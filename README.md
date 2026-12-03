@@ -1,3 +1,8 @@
+[![make.fun](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/cassim1030/midnight-toast/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/cassim1030/midnight-toast/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[View the bounty on make.fun](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+
 # Midnight Chilli-Honey Peanut Toast
 
 make.fun entry for **The Midnight Toast Recipe Contest**
